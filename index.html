@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Restaurant</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: #003366;
+        }
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            display: flex;
+            gap: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            background: linear-gradient(rgba(0, 51, 102, 0.5), rgba(0, 51, 102, 0.5)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5em;
+        }
+        .section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .section h3 {
+            margin-bottom: 20px;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: #f0f8ff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        /* Mobile Menu */
+        .menu-toggle {
+            display: none;
+            background: white;
+            color: #003366;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+                flex-direction: column;
+                background-color: #003366;
+                position: absolute;
+                top: 60px;
+                right: 0;
+                width: 200px;
+                padding: 10px;
+            }
+            nav.show {
+                display: flex;
+            }
+            .menu-toggle {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Water Restaurant</h1>
+    <span class="menu-toggle" onclick="toggleMenu()">☰ Menu</span>
+    <nav id="menu">
+        <a href="#home">Home</a>
+        <a href="#hospitality">Hospitality</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Indoor & Outdoor Dining Experience</h2>
+    <p>We offer premium hospitality with a serene environment, perfect for any occasion.</p>
+</section>
+
+<section class="section" id="hospitality">
+    <h3>Our Hospitality</h3>
+    <div class="services">
+        <div class="card">
+            <h4>Indoor Service</h4>
+            <p>Enjoy a cozy indoor atmosphere with elegant décor and top-notch service.</p>
+        </div>
+        <div class="card">
+            <h4>Outdoor Service</h4>
+            <p>Experience open-air dining with scenic views and fresh air.</p>
+        </div>
+        <div class="card">
+            <h4>Special Events</h4>
+            <p>We host birthdays, weddings, and corporate events with tailored services.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h3>Contact Us</h3>
+    <p>📞 Phone: <strong>09027401540</strong></p>
+    <p>📍 Location: 53, Olatilewa Street, Lawanson, Surulere, Lagos</p>
+</section>
+
+<footer>
+    &copy; 2025 Water Restaurant | All Rights Reserved
+</footer>
+
+<script>
+    function toggleMenu() {
+        document.getElementById("menu").classList.toggle("show");
+    }
+</script>
+
+</body>
+</html>
